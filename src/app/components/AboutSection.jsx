@@ -9,11 +9,11 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2">
-        <li>React</li>
-        <li>React-Native</li>
-        <li>Next.js</li>
-        <li>TypeScript</li>
-        <li>JavaScript</li>
+        <li>JavaScript, TypeScript, React, Next.js, React Native</li>
+        <li>HTML, CSS, Tailwind CSS</li>
+        <li>Git, Figma, Jira</li>
+        <li>Python, pandas, scikit-learn</li>
+        <li>Docker, Nginx</li>
       </ul>
     ),
   },

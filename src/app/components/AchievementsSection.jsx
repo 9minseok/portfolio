@@ -12,7 +12,7 @@ const AnimatedNumbers = dynamic(
 const achievementsList = [
   {
     metric: "Projects",
-    value: "7",
+    value: "10",
     postfix: "+",
   },
   {
@@ -25,7 +25,7 @@ const achievementsList = [
   },
   {
     metric: "Years",
-    value: "1",
+    value: "2",
   },
 ];
 
